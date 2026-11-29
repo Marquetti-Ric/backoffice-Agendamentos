@@ -1,6 +1,6 @@
 
 const MODO=(window.CONFIG&&CONFIG.supabaseUrl&&CONFIG.supabaseAnonKey)?"nuvem":"local";
-const APP_EXEMPLO={android:"apps/vivarium.apk",versao:"0.3-prototipo",tamanho:"1,3 MB",data:"19/11/2026",icone:"apps/vivarium-icone.png",ios:"testflight",iosBuild:"7",iosData:"25/11/2026",iosNome:"Vivarium Spa",iosLink:""};
+const APP_EXEMPLO={android:"apps/vivarium.apk",versao:"0.3-prototipo",tamanho:"1,3 MB",data:"19/11/2026",icone:"apps/vivarium-icone.png",ios:"testflight",iosBuild:"8",iosData:"29/11/2026",iosNome:"Vivarium Spa",iosLink:""};
 
 /* ---------- utilidades ---------- */
 const $=(s,r=document)=>r.querySelector(s);
